@@ -1,0 +1,13 @@
+# ── Web framework ────────────────────────────────────────────────────────────
+fastapi==0.115.12
+uvicorn[standard]==0.34.2          # ASGI server (includes uvloop + httptools)
+
+# ── ML / NLP ─────────────────────────────────────────────────────────────────
+transformers==4.51.3
+torch==2.6.0                       # CPU-only; swap for torch+cu12x on GPU hosts
+
+# ── Observability ────────────────────────────────────────────────────────────
+prometheus-fastapi-instrumentator==7.1.0
+
+# ── Data validation ──────────────────────────────────────────────────────────
+pydantic==2.11.3                   # Bundled with FastAPI; pinned for reproducibility
